@@ -1,0 +1,6 @@
+
+{
+  "name": "Fantasy Winter Olympics Scoreboard",
+  "description": "A real-time scoreboard for a fantasy winter olympics league, tracking medals and calculating points (Gold: 5, Silver: 3, Bronze: 1) for custom teams using Google Search grounding.",
+  "requestFramePermissions": []
+}
